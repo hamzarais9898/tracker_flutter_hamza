@@ -1,0 +1,32 @@
+name: tracker_flutter
+description: "Application mobile SAAS de suivi de gasoil et de maintenance de véhicules."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Firebase
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.2
+  # Pile technologique imposée
+  go_router: ^14.6.2
+  flutter_riverpod: ^2.6.1
+  dio: ^5.7.0
+  # UI
+  intl: ^0.20.2
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
